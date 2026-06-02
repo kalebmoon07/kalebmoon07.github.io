@@ -1,6 +1,6 @@
 # Homepage
 
-Personal academic website built on Jekyll/Academic Pages, with selected content synced from the LaTeX CV in `resume-main`.
+Personal academic website built on Jekyll/[Academic Pages](https://github.com/academicpages/academicpages.github.io), with selected content synced from the LaTeX CV in `resume-main`.
 
 ## Content Model
 

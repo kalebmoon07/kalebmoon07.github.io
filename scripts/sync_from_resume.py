@@ -618,7 +618,7 @@ def sync_collections(homepage_root: Path, publications: list[dict[str, Any]], pa
 
 
 def ensure_plan_file(homepage_root: Path) -> None:
-    plan_path = homepage_root / ".tmp" / "260411_update_from_cv.md"
+    plan_path = homepage_root / "scripts" / "update_from_cv.md"
     plan_path.parent.mkdir(parents=True, exist_ok=True)
     plan_path.write_text(
         """# Sync Website from LaTeX CV via `_pages/cv.md`

@@ -17,4 +17,5 @@ package-lock.json
 .bundle/
 
 # Ignore folders related to IDEs
-.vscode/
+.vscode/settings.json
+.tmp/sync_from_resume.local.json
