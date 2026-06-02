@@ -50,6 +50,7 @@ author_profile: false
 {% endfor %}
 </ol>
 
+{% if working_papers.size > 0 %}
 ## Working Papers
 
 <ol>
@@ -67,6 +68,7 @@ author_profile: false
   </li>
 {% endfor %}
 </ol>
+{% endif %}
 
 ## Patents
 

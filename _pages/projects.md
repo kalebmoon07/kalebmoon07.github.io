@@ -32,7 +32,7 @@ author_profile: false
   * (Korea) National Research Foundation & Ministry of Science and ICT (MSIT) ; (France) Ministry for Europe and Foreign Affairs (MEAE) & Ministry of Higher Education, Research and Innovation (MESRI)
   * Program: Science and Technology Amicable Relationships (STAR)
   * PIs: Prof. Kangbok Lee & Dr. Loïc Paulevé (Univ. Bordeaux, CNRS, Bordeaux INP, LaBRI)
-* **Development of Next-generation Scheduling Framework Based on Explainable Deep Reinforcement Learning<sup>[KL]</sup>** (Mar 2023 – Feb 2027)
+* **Development of Next-generation Scheduling Framework Based on Explainable Deep Reinforcement Learning<sup>[KL]</sup>** (Mar 2023 – May 2026)
   * National Research Foundation, Korea
   * Program: Mid-career Research Program
 * **Algorithm Development For Gene Regulatory Network Analysis via Optimization<sup>[KL]</sup>** (Jun 2022 – May 2023)
