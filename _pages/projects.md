@@ -6,6 +6,7 @@ author_profile: false
 ---
 
 <!-- BEGIN AUTO-SYNC: projects-sections -->
+
 ## As a project leader
 
 ### Research Projects
@@ -67,4 +68,5 @@ author_profile: false
 * **Steelmaking Scheduling Considering Secondary Refinement Process<sup>[KL]</sup>** (Sep 2017 – Jun 2018)
   * POSCO, Korea
   * Program: Joint Research on Smart Solution (JRSS)
+
 <!-- END AUTO-SYNC: projects-sections -->

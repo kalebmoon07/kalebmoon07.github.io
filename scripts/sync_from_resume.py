@@ -323,11 +323,15 @@ def replace_marked_section(path: Path, name: str, new_content: str) -> None:
     begin = BEGIN_MARKER.format(name=name)
     end = END_MARKER.format(name=name)
     original = path.read_text(encoding="utf-8")
-    replacement = f"{begin}\n{new_content.rstrip()}\n{end}"
+    # Blank lines around the markers are required, not cosmetic: kramdown folds a
+    # comment into the adjacent block otherwise, which turns a setext heading
+    # ("Skills" over "======") into a paragraph and swallows the END marker into
+    # the last list item.
+    replacement = f"{begin}\n\n{new_content.strip()}\n\n{end}"
     if begin in original and end in original:
         updated = re.sub(
             re.escape(begin) + r".*?" + re.escape(end),
-            replacement,
+            lambda _match: replacement,
             original,
             count=1,
             flags=re.S,
@@ -499,7 +503,9 @@ def render_detail_list(items: list[str], indent: str = "  ") -> list[str]:
     return lines
 
 
-def render_about_block(interests: list[dict[str, str]], work: list[dict[str, Any]], awards: list[dict[str, Any]], activities: list[dict[str, str]]) -> str:
+# The about page is synced as two blocks so the hand-maintained Education
+# section can sit between them, directly after Work Experience.
+def render_about_experience_block(interests: list[dict[str, str]], work: list[dict[str, Any]]) -> str:
     lines = ["## Research Interests", ""]
     for interest in interests:
         lines.append(f"* **{interest['topic']}**: {interest['details']}")
@@ -507,7 +513,11 @@ def render_about_block(interests: list[dict[str, str]], work: list[dict[str, Any
     for item in work:
         lines.append(f"* **{item['title']}**, {item['organization']} ({item['date']})")
         lines.extend(render_detail_list(item["details"]))
-    lines.extend(["", "## Awards", ""])
+    return "\n".join(lines).rstrip()
+
+
+def render_about_awards_block(awards: list[dict[str, Any]], activities: list[dict[str, str]]) -> str:
+    lines = ["## Awards", ""]
     for award in awards:
         lines.append(f"* **{award['title']}**, {award['organization']} ({award['date']})")
         lines.extend(render_detail_list(award["details"]))
@@ -541,13 +551,18 @@ def render_projects_block(projects: dict[str, list[dict[str, Any]]]) -> str:
     return "\n".join(lines).rstrip()
 
 
-def render_cv_block(work: list[dict[str, Any]], skills: list[dict[str, Any]]) -> str:
+# Same two-block split as the about page, for the same reason.
+def render_cv_work_block(work: list[dict[str, Any]]) -> str:
     lines = ["Work experience", "======"]
     for item in work:
         lines.append(f"* **{item['title']}**, {item['organization']} ({item['date']})")
         lines.extend(render_detail_list(item["details"]))
         lines.append("")
-    lines.extend(["Skills", "======"])
+    return "\n".join(lines).rstrip()
+
+
+def render_cv_skills_block(skills: list[dict[str, Any]]) -> str:
+    lines = ["Skills", "======"]
     for skill in skills:
         lines.append(f"* {skill['name']}: {', '.join(skill['keywords'])}")
     return "\n".join(lines).rstrip()
@@ -685,9 +700,13 @@ def main() -> None:
     teaching = parse_teaching(cv_dir / "teaching.tex")
 
     sync_collections(homepage_root, exported["publications"], exported["patents"], talks, teaching)
-    replace_marked_section(homepage_root / "_pages" / "about.md", "about-sections", render_about_block(interests, work, awards, activities))
+    about_page = homepage_root / "_pages" / "about.md"
+    cv_page = homepage_root / "_pages" / "cv.md"
+    replace_marked_section(about_page, "about-sections", render_about_experience_block(interests, work))
+    replace_marked_section(about_page, "about-awards-activities", render_about_awards_block(awards, activities))
     replace_marked_section(homepage_root / "_pages" / "projects.md", "projects-sections", render_projects_block(projects))
-    replace_marked_section(homepage_root / "_pages" / "cv.md", "cv-sections", render_cv_block(work, skills))
+    replace_marked_section(cv_page, "cv-sections", render_cv_work_block(work))
+    replace_marked_section(cv_page, "cv-skills", render_cv_skills_block(skills))
     ensure_plan_file(homepage_root)
 
     print("Homepage sync complete.")

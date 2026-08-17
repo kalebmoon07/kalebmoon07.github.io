@@ -9,6 +9,19 @@ redirect_from:
 
 {% include base_path %}
 
+<!-- BEGIN AUTO-SYNC: cv-sections -->
+
+Work experience
+======
+* **Assistant Professor**, Department of Industrial Engineering ; UNIST (Ulsan National Institute of Science and Technology), Ulsan, Korea (Aug 2026 – present)
+
+* **Postdoctoral Researcher**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
+  * Advisor: Prof. Kangbok Lee
+
+* **Lecturer**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
+
+<!-- END AUTO-SYNC: cv-sections -->
+
 Education
 ======
 * Ph.D. in Industrial and Management Engineering, POSTECH (Pohang University of Science and Technology), 2020-2025
@@ -19,15 +32,7 @@ Education
   * Advisor: Prof. Kangbok Lee
 * B.S. in Industrial and Management Engineering, POSTECH (Pohang University of Science and Technology), 2015-2018
 
-<!-- BEGIN AUTO-SYNC: cv-sections -->
-Work experience
-======
-* **Assistant Professor**, Department of Industrial Engineering ; UNIST (Ulsan National Institute of Science and Technology), Ulsan, Korea (Aug 2026 – present)
-
-* **Postdoctoral Researcher**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
-  * Advisor: Prof. Kangbok Lee
-
-* **Lecturer**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
+<!-- BEGIN AUTO-SYNC: cv-skills -->
 
 Skills
 ======
@@ -36,7 +41,8 @@ Skills
 * Optimization tools: Gurobi, CPLEX, Google OR-Tools, Pyomo, CVX, SCIP, CP Optimizer, Fujitsu DA
 * DevOps: Git, GitHub, Docker
 * OA & RPA: MS 365, LaTeX, Beamer, TikZ, Markdown, MS Power Automate, Graphviz
-<!-- END AUTO-SYNC: cv-sections -->
+
+<!-- END AUTO-SYNC: cv-skills -->
 
 Publications
 ======

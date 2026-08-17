@@ -13,17 +13,8 @@ redirect_from:
   * 50 UNIST-gil, Ulju-gun, Ulsan 44919, Republic of Korea
   * Tel: +82-52-217-3724 &middot; [kaleb.moon@unist.ac.kr](mailto:kaleb.moon@unist.ac.kr)
 
-## Education
-
-* **Ph.D. in Industrial and Management Engineering**, POSTECH (2020-2025)
-  * Thesis: Multilevel Optimization for Precision Medicine: A Boolean Network Control Approach
-  * Advisor: Prof. Kangbok Lee
-* **M.S. in Industrial and Management Engineering**, POSTECH (2018-2020)
-  * Thesis: Strategic Location Problem for Last-mile Delivery with Relaying Drones
-  * Advisor: Prof. Kangbok Lee
-* **B.S. in Industrial and Management Engineering**, POSTECH (2015-2018)
-
 <!-- BEGIN AUTO-SYNC: about-sections -->
+
 ## Research Interests
 
 * **Bilevel & Multilevel optimization**: Mathematical optimization, Computational complexity theory
@@ -36,6 +27,20 @@ redirect_from:
 * **Postdoctoral Researcher**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
   * Advisor: Prof. Kangbok Lee
 * **Lecturer**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
+
+<!-- END AUTO-SYNC: about-sections -->
+
+## Education
+
+* **Ph.D. in Industrial and Management Engineering**, POSTECH (2020-2025)
+  * Thesis: Multilevel Optimization for Precision Medicine: A Boolean Network Control Approach
+  * Advisor: Prof. Kangbok Lee
+* **M.S. in Industrial and Management Engineering**, POSTECH (2018-2020)
+  * Thesis: Strategic Location Problem for Last-mile Delivery with Relaying Drones
+  * Advisor: Prof. Kangbok Lee
+* **B.S. in Industrial and Management Engineering**, POSTECH (2015-2018)
+
+<!-- BEGIN AUTO-SYNC: about-awards-activities -->
 
 ## Awards
 
@@ -52,4 +57,5 @@ redirect_from:
 * Computers & Industrial Engineering (2024 – present)
 * OR Spectrum (2023 – present)
 * International Journal of Production Research (2022 – present)
-<!-- END AUTO-SYNC: about-sections -->
+
+<!-- END AUTO-SYNC: about-awards-activities -->
