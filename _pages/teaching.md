@@ -19,7 +19,7 @@ author_profile: false
 
 <ul>
 {% for item in group.items %}
-  <li><strong>{{ item.title }}</strong></li>
+  <li><strong>{{ item.title }}</strong>{% if item.display_date %} ({{ item.display_date }}){% endif %}</li>
 {% endfor %}
 </ul>
 {% endfor %}
@@ -31,7 +31,7 @@ author_profile: false
 
 <ul>
 {% for item in group.items %}
-  <li><strong>{{ item.title }}</strong></li>
+  <li><strong>{{ item.title }}</strong>{% if item.display_date %} ({{ item.display_date }}){% endif %}</li>
 {% endfor %}
 </ul>
 {% endfor %}

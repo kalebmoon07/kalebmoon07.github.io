@@ -169,7 +169,7 @@ Teaching
 <ul>
 {% for item in cv_lecturer %}
   <li>
-    <strong>{{ item.title }}</strong>{% if item.institution %}, {{ item.institution }}{% endif %}
+    <strong>{{ item.title }}</strong>{% if item.institution %}, {{ item.institution }}{% endif %}{% if item.display_date %} ({{ item.display_date }}){% endif %}
   </li>
 {% endfor %}
 </ul>
@@ -178,7 +178,7 @@ Teaching
 <ul>
 {% for item in cv_assistant %}
   <li>
-    <strong>{{ item.title }}</strong>{% if item.institution %}, {{ item.institution }}{% endif %}
+    <strong>{{ item.title }}</strong>{% if item.institution %}, {{ item.institution }}{% endif %}{% if item.display_date %} ({{ item.display_date }}){% endif %}
   </li>
 {% endfor %}
 </ul>
