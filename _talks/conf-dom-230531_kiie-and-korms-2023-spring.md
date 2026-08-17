@@ -8,7 +8,5 @@ talk_type: "conference_domestic"
 presenter_note:
   - "Robust fleet management in crowdsourced last-mile delivery of online retailers: the role of a mix with private vehicles*"
   - "Computational complexity of minimal trap spaces in Boolean networks (Poster)*"
-  - "Analysis of Combining LPT and MULTIFIT Algorithms for Identical Parallel Machine Scheduling to Minimize the Makespan (Poster)"
-  - "A critical review of planning and scheduling in steel-making and continuous casting processes in the steel industry"
 sequence: 2
 ---

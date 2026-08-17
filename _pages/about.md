@@ -26,15 +26,16 @@ redirect_from:
 <!-- BEGIN AUTO-SYNC: about-sections -->
 ## Research Interests
 
-* **Bilevel optimization**: Mathematical optimization, Computational complexity theory
-* **Production planning & scheduling**: Matheuristics, Constraint programming
+* **Bilevel & Multilevel optimization**: Mathematical optimization, Computational complexity theory
+* **Production planning & Scheduling**: Manufacturing systems, Supply chain management, Logistics
 * **Computational biology**: Boolean networks, Gene regulatory networks, Metabolic networks
 
 ## Work Experience
 
-* **Postdoctoral Researcher**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – present)
+* **Assistant Professor**, Department of Industrial Engineering ; UNIST (Ulsan National Institute of Science and Technology), Ulsan, Korea (Aug 2026 – present)
+* **Postdoctoral Researcher**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
   * Advisor: Prof. Kangbok Lee
-* **Lecturer**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – present)
+* **Lecturer**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
 * **Visiting Research Fellow**, Department of Industrial Engineering ; Swanson School of Engineering at University of Pittsburgh, Pittsburgh, PA, USA (Dec 2025 – Jan 2026)
   * Host: Prof. Bo Zeng
 * **Visiting Predoctoral Fellow**, Modèles & Technologies pour la Vérification Team ; Laboratoire Bordelais de Recherche en Informatique (LaBRI) at U. of Bordeaux, Talence, France (Jun & Nov 2024, Sep 2025)
@@ -48,9 +49,7 @@ redirect_from:
 ## Awards
 
 * **Best Doctoral Dissertation Award**, Department of Industrial and Management Engineering, POSTECH (Feb 2026)
-  * For the best doctoral dissertation among Ph.D. graduates of the department in 2025
 * **Best Presenter Award**, Department of Industrial and Management Engineering, POSTECH (Feb 2019)
-  * For the best thesis presentation among M.S. and Ph.D. candidates of the department
 
 ## Academic Activities
 

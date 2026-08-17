@@ -7,5 +7,5 @@ display_date: "Nov 6 – 7"
 talk_type: "conference_domestic"
 presenter_note:
   - "A Taxonomy of Control Problems in Boolean Networks*"
-sequence: 6
+sequence: 5
 ---

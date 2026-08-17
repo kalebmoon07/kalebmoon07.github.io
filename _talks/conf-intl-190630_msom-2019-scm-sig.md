@@ -7,5 +7,5 @@ display_date: "Jun 30 – Jul 2"
 talk_type: "conference_international"
 presenter_note:
   - "Strategic Location Problem for Synchronized Last-mile Delivery with Relaying Drones*"
-sequence: 7
+sequence: 6
 ---

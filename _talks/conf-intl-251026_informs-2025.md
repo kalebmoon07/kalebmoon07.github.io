@@ -7,6 +7,5 @@ display_date: "Oct 26 – 29"
 talk_type: "conference_international"
 presenter_note:
   - "A Taxonomy of Control Problems in Boolean Networks*"
-  - "The Approximation Ratio of the MULTIFIT Algorithm: A Computer-Assisted Proof (Poster)"
-sequence: 16
+sequence: 11
 ---

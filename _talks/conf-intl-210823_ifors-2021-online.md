@@ -7,6 +7,5 @@ display_date: "Aug 23 – 27"
 talk_type: "conference_international"
 presenter_note:
   - "Strategic Location Problem for Synchronized Last-mile Delivery with Relaying Drones*"
-  - "Workforce planning with crowdsourced logistics under regulations"
-sequence: 9
+sequence: 8
 ---

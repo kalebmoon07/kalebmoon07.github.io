@@ -7,5 +7,5 @@ display_date: "Sep 25 – 29"
 talk_type: "conference_international"
 presenter_note:
   - "Rescheduling Problem for Heavy Cargo Logistics with Transporters*"
-sequence: 12
+sequence: 10
 ---

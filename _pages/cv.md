@@ -22,10 +22,12 @@ Education
 <!-- BEGIN AUTO-SYNC: cv-sections -->
 Work experience
 ======
-* **Postdoctoral Researcher**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – present)
+* **Assistant Professor**, Department of Industrial Engineering ; UNIST (Ulsan National Institute of Science and Technology), Ulsan, Korea (Aug 2026 – present)
+
+* **Postdoctoral Researcher**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
   * Advisor: Prof. Kangbok Lee
 
-* **Lecturer**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – present)
+* **Lecturer**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
 
 * **Visiting Research Fellow**, Department of Industrial Engineering ; Swanson School of Engineering at University of Pittsburgh, Pittsburgh, PA, USA (Dec 2025 – Jan 2026)
   * Host: Prof. Bo Zeng

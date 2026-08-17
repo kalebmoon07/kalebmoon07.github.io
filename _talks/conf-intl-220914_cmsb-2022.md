@@ -8,5 +8,5 @@ talk_type: "conference_international"
 presenter_note:
   - "Bilevel Integer Programming Approach for Solving Control Problems on Boolean Networks*"
   - "Computational Complexity of Trap Spaces in Boolean Networks (Poster)*"
-sequence: 11
+sequence: 9
 ---

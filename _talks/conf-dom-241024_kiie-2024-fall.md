@@ -7,5 +7,5 @@ display_date: "Oct 24 – 25"
 talk_type: "conference_domestic"
 presenter_note:
   - "Reprogramming cell fate: A survey of control problems in Boolean networks*"
-sequence: 5
+sequence: 4
 ---
