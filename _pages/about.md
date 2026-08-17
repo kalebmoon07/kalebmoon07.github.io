@@ -1,15 +1,17 @@
 ---
 permalink: /
-title: "Postdoctoral Researcher & Lecturer at POSTECH"
+title: "Assistant Professor at UNIST"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-* Pohang University of Science and Technology [(POSTECH)](https://www.postech.ac.kr/eng/index.do)
-  * The Department of Industrial and Management Engineering [(POSTECH IME)](https://ime.postech.ac.kr/en/)
-* Management Science and Optimization Lab [(MSO Lab)](https://www.msolab.org/)
+* Ulsan National Institute of Science and Technology [(UNIST)](https://www.unist.ac.kr/)
+  * Department of Industrial Engineering [(UNIST IE)](https://ie.unist.ac.kr/)
+* Office: Bldg. 112 (Engineering Bldg. 5), Rm. 301-3
+  * 50 UNIST-gil, Ulju-gun, Ulsan 44919, Republic of Korea
+  * Tel: +82-52-217-3724 &middot; [kaleb.moon@unist.ac.kr](mailto:kaleb.moon@unist.ac.kr)
 
 ## Education
 
