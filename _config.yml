@@ -25,11 +25,11 @@ author:
   avatar           : "profiles/240126_NY_Hersheys_cropped.jpg"
   name             : "Kyungduk Moon"
   pronouns         : # example: "she/her"  
-  bio              : "Postdoc & Lecturer at POSTECH IME"
-  location         : # "Pohang, Korea"
-  employer         : # "POSTECH"
+  bio              : "Assistant Professor at UNIST IE"
+  location         : "Ulsan, Korea"
+  employer         : "UNIST"
   uri              : # https://msolab.org
-  email            : "kaleb.moon@postech.ac.kr" 
+  email            : "kaleb.moon@unist.ac.kr"
 
   # Academic websites
   academia         : # URL
