@@ -9,22 +9,29 @@ author_profile: false
 {% assign taught_courses = site.teaching | where: "teaching_type", "lecturer" | sort: "sequence" | reverse %}
 {% assign assistant_courses = site.teaching | where: "teaching_type", "assistant" | sort: "sequence" | reverse %}
 
+{% assign taught_groups = taught_courses | group_by: "institution" %}
+{% assign assistant_groups = assistant_courses | group_by: "institution" %}
+
 ## Courses Taught
 
-### @ POSTECH
+{% for group in taught_groups %}
+{% if group.name and group.name != "" %}### @ {{ group.name }}{% endif %}
 
 <ul>
-{% for item in taught_courses %}
-  <li>
-    {% if item.course_url %}<a href="{{ item.course_url }}"><strong>{{ item.title }}</strong></a>{% else %}<strong>{{ item.title }}</strong>{% endif %}
-  </li>
-{% endfor %}
-</ul>
-
-## Teaching Assistant @ POSTECH
-
-<ul>
-{% for item in assistant_courses %}
+{% for item in group.items %}
   <li><strong>{{ item.title }}</strong></li>
 {% endfor %}
 </ul>
+{% endfor %}
+
+## Teaching Assistant
+
+{% for group in assistant_groups %}
+{% if group.name and group.name != "" %}### @ {{ group.name }}{% endif %}
+
+<ul>
+{% for item in group.items %}
+  <li><strong>{{ item.title }}</strong></li>
+{% endfor %}
+</ul>
+{% endfor %}

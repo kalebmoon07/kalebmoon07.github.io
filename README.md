@@ -36,7 +36,6 @@ The website sync uses the LaTeX CV as the source of truth for:
 The following stay hand-maintained on the website and are intentionally not overwritten by the sync:
 
 - Education on `/` and `/cv/`
-- Scholarships on `/projects/`
 
 ## Resume Repo Connection
 
@@ -99,7 +98,7 @@ After serving locally, verify:
 - Talks shows 10 international conference presentations, 6 domestic conference presentations, and 3 seminar/research talks.
 - Teaching shows 1 lecturer course and 2 teaching assistant entries.
 - `/cv/` shows the synced work experience and skills, but keeps education as a static section.
-- `/projects/` shows synced projects, but keeps scholarships as a static section. -->
+- `/projects/` shows synced projects. -->
 
 ## Notes
 

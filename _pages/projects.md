@@ -68,14 +68,3 @@ author_profile: false
   * POSCO, Korea
   * Program: Joint Research on Smart Solution (JRSS)
 <!-- END AUTO-SYNC: projects-sections -->
-
-## Scholarships
-
-* Overseas Dispatch Support Program for Graduate Students, POSTECH (Oct 2024)
-* Boeing Scholarship, POSTECH (Mar & Sep 2017)
-* Honorary Scholarship, POSTECH (Mar 2017)
-* STX Foundation Scholarship, STX Foundation (Mar 2017 – Aug 2018)
-* POSTECH Church Scholarship, POSTECH Church (Jan 2017)
-* Silent Love Scholarship, POSTECH (Mar & Sep 2016)
-* Work Scholarship, POSTECH (Mar 2016 – Feb 2017)
-* Jigok Scholarship, POSTECH (Mar 2015 – Feb 2017)

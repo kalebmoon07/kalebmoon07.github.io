@@ -463,6 +463,9 @@ def parse_teaching(path: Path) -> list[dict[str, Any]]:
     entries = []
     for subsection in split_sections(text, "cvsubsection", 1):
         teaching_type = "lecturer" if "lecturer" in subsection["title"].lower() else "assistant"
+        # Subsection titles carry the school, e.g. "Lecturer (at UNIST)".
+        institution_match = re.search(r"\(\s*at\s+([^)]+)\)", subsection["title"], flags=re.I)
+        institution = institution_match.group(1).strip() if institution_match else ""
         for order, (args, _, _) in enumerate(extract_macro_args(subsection["content"], "teachingentry", 4), start=1):
             title_arg = args[0]
             course_url = None
@@ -473,7 +476,7 @@ def parse_teaching(path: Path) -> list[dict[str, Any]]:
             entries.append(
                 {
                     "title": title_text,
-                    "institution": "POSTECH",
+                    "institution": institution,
                     "date": latex_to_text(args[3]),
                     "display_date": latex_to_text(args[3]),
                     "teaching_type": teaching_type,
@@ -670,7 +673,9 @@ def main() -> None:
     cv_dir = resume_root / "latex" / "cv"
 
     exported = load_exported_publications(resume_root, homepage_root)
-    work = parse_proj_entries(cv_dir / "experience.tex") + parse_proj_entries(cv_dir / "visiting_fellowship.tex")
+    # visiting_fellowship.tex is intentionally not synced: the website lists
+    # professional appointments only, not visiting fellowships or internships.
+    work = parse_proj_entries(cv_dir / "experience.tex")
     skills = parse_skills(cv_dir / "skills.tex")
     interests = parse_research_interests(cv_dir / "research_interest.tex")
     awards = parse_proj_entries(cv_dir / "award.tex")
