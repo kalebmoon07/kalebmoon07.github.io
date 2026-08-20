@@ -168,12 +168,12 @@ Talks
 
 Teaching
 ======
-{% assign cv_lecturer = site.teaching | where: "teaching_type", "lecturer" | sort: "sequence" | reverse %}
+{% assign cv_instructor = site.teaching | where: "teaching_type", "instructor" | sort: "sequence" | reverse %}
 {% assign cv_assistant = site.teaching | where: "teaching_type", "assistant" | sort: "sequence" | reverse %}
 
-## Lecturer
+## Instructor
 <ul>
-{% for item in cv_lecturer %}
+{% for item in cv_instructor %}
   <li>
     <strong>{{ item.title }}</strong>{% if item.institution %}, {{ item.institution }}{% endif %}{% if item.display_date %} ({{ item.display_date }}){% endif %}
   </li>

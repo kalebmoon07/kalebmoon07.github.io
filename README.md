@@ -96,7 +96,7 @@ After serving locally, verify:
 
 - Research shows 5 journal papers, 4 conference proceedings, 4 working papers, and 1 patent.
 - Talks shows 10 international conference presentations, 6 domestic conference presentations, and 3 seminar/research talks.
-- Teaching shows 1 lecturer course and 2 teaching assistant entries.
+- Teaching shows 2 instructor courses (UNIST, POSTECH) and 2 teaching assistant entries.
 - `/cv/` shows the synced work experience and skills, but keeps education as a static section.
 - `/projects/` shows synced projects. -->
 

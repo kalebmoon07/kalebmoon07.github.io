@@ -6,7 +6,7 @@ author_profile: false
 ---
 (G: Graduate, U: Undergraduate)
 
-{% assign taught_courses = site.teaching | where: "teaching_type", "lecturer" | sort: "sequence" | reverse %}
+{% assign taught_courses = site.teaching | where: "teaching_type", "instructor" | sort: "sequence" | reverse %}
 {% assign assistant_courses = site.teaching | where: "teaching_type", "assistant" | sort: "sequence" | reverse %}
 
 {% assign taught_groups = taught_courses | group_by: "institution" %}

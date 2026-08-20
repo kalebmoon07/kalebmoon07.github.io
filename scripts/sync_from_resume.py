@@ -253,7 +253,7 @@ def talk_type_slug(talk_type: str) -> str:
 def teaching_type_slug(teaching_type: str) -> str:
     return {
         "assistant": "TA",
-        "lecturer": "lecturer",
+        "instructor": "instructor",
     }.get(teaching_type, slugify(teaching_type))
 
 
@@ -466,8 +466,10 @@ def parse_teaching(path: Path) -> list[dict[str, Any]]:
     text = strip_latex_comments(path.read_text(encoding="utf-8"))
     entries = []
     for subsection in split_sections(text, "cvsubsection", 1):
-        teaching_type = "lecturer" if "lecturer" in subsection["title"].lower() else "assistant"
-        # Subsection titles carry the school, e.g. "Lecturer (at UNIST)".
+        # Only the TA subsection is matched by name; everything else is a course
+        # the CV owner taught, whether the CV calls it "Instructor" or "Lecturer".
+        teaching_type = "assistant" if "assistant" in subsection["title"].lower() else "instructor"
+        # Subsection titles carry the school, e.g. "Instructor (at UNIST)".
         institution_match = re.search(r"\(\s*at\s+([^)]+)\)", subsection["title"], flags=re.I)
         institution = institution_match.group(1).strip() if institution_match else ""
         for order, (args, _, _) in enumerate(extract_macro_args(subsection["content"], "teachingentry", 4), start=1):
