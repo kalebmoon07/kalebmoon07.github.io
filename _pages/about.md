@@ -25,7 +25,7 @@ redirect_from:
 
 * **Assistant Professor**, Department of Industrial Engineering ; UNIST (Ulsan National Institute of Science and Technology), Ulsan, Korea (Aug 2026 – present)
 * **Postdoctoral Researcher**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
-  * Advisor: Prof. Kangbok Lee
+  * Advisor: [Prof. Kangbok Lee](https://www.msolab.org/director)
 * **Lecturer**, Department of Industrial and Management Engineering ; POSTECH (Pohang University of Science and Technology), Pohang, Korea (Aug 2025 – Aug 2026)
 
 <!-- END AUTO-SYNC: about-sections -->
@@ -34,10 +34,10 @@ redirect_from:
 
 * **Ph.D. in Industrial and Management Engineering**, POSTECH (2020-2025)
   * Thesis: Multilevel Optimization for Precision Medicine: A Boolean Network Control Approach
-  * Advisor: Prof. Kangbok Lee
+  * Advisor: [Prof. Kangbok Lee](https://www.msolab.org/director)
 * **M.S. in Industrial and Management Engineering**, POSTECH (2018-2020)
   * Thesis: Strategic Location Problem for Last-mile Delivery with Relaying Drones
-  * Advisor: Prof. Kangbok Lee
+  * Advisor: [Prof. Kangbok Lee](https://www.msolab.org/director)
 * **B.S. in Industrial and Management Engineering**, POSTECH (2015-2018)
 
 <!-- BEGIN AUTO-SYNC: about-awards-activities -->
