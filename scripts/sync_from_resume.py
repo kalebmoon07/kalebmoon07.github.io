@@ -16,6 +16,13 @@ from typing import Any
 BEGIN_MARKER = "<!-- BEGIN AUTO-SYNC: {name} -->"
 END_MARKER = "<!-- END AUTO-SYNC: {name} -->"
 
+# Names that always link to a page on the website, however the CV writes them.
+# The CV keeps these as plain text, so a link hand-added inside a synced block
+# is overwritten on the next run; linkifying here is what keeps it alive.
+AUTO_LINKS = {
+    "Prof. Kangbok Lee": "https://www.msolab.org/director",
+}
+
 
 def strip_latex_comments(text: str) -> str:
     return "\n".join(re.sub(r"(?<!\\)%.*$", "", line) for line in text.splitlines())
@@ -319,7 +326,16 @@ def reset_generated_collection(directory: Path) -> None:
         path.unlink()
 
 
-def replace_marked_section(path: Path, name: str, new_content: str) -> None:
+def apply_auto_links(text: str) -> str:
+    for label, url in AUTO_LINKS.items():
+        # Leave the name alone where it is already a markdown link, whether the
+        # CV supplied the href or an earlier pass already linked it.
+        pattern = re.compile(r"(?<!\[)" + re.escape(label) + r"(?!\]\()")
+        text = pattern.sub(f"[{label}]({url})", text)
+    return text
+
+
+def replace_marked_section(path: Path, name: str, new_content: str, auto_link: bool = True) -> None:
     begin = BEGIN_MARKER.format(name=name)
     end = END_MARKER.format(name=name)
     original = path.read_text(encoding="utf-8")
@@ -327,7 +343,10 @@ def replace_marked_section(path: Path, name: str, new_content: str) -> None:
     # comment into the adjacent block otherwise, which turns a setext heading
     # ("Skills" over "======") into a paragraph and swallows the END marker into
     # the last list item.
-    replacement = f"{begin}\n\n{new_content.strip()}\n\n{end}"
+    body = new_content.strip()
+    if auto_link:
+        body = apply_auto_links(body)
+    replacement = f"{begin}\n\n{body}\n\n{end}"
     if begin in original and end in original:
         updated = re.sub(
             re.escape(begin) + r".*?" + re.escape(end),
@@ -706,7 +725,14 @@ def main() -> None:
     cv_page = homepage_root / "_pages" / "cv.md"
     replace_marked_section(about_page, "about-sections", render_about_experience_block(interests, work))
     replace_marked_section(about_page, "about-awards-activities", render_about_awards_block(awards, activities))
-    replace_marked_section(homepage_root / "_pages" / "projects.md", "projects-sections", render_projects_block(projects))
+    # The projects page names the PI on nearly every entry, so linking each
+    # mention would read as noise; the about and CV pages link it instead.
+    replace_marked_section(
+        homepage_root / "_pages" / "projects.md",
+        "projects-sections",
+        render_projects_block(projects),
+        auto_link=False,
+    )
     replace_marked_section(cv_page, "cv-sections", render_cv_work_block(work))
     replace_marked_section(cv_page, "cv-skills", render_cv_skills_block(skills))
     ensure_plan_file(homepage_root)
