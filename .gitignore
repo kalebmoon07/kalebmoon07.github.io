@@ -19,3 +19,26 @@ package-lock.json
 # Ignore folders related to IDEs
 .vscode/settings.json
 .tmp/sync_from_resume.local.json
+
+# --- added by /git-manage ---
+# Python artifacts from scripts/ (sync_from_resume.py, talkmap.py, markdown_generator/).
+# Focused subset of github/gitignore/Python.gitignore: this is a Jekyll site, not a
+# Python package, so the packaging and web-framework sections are left out.
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# Jupyter Notebook (talkmap.ipynb / talkmap_out.ipynb)
+.ipynb_checkpoints
+
+# Environments
+.venv
+venv/
+ENV/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
