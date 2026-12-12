@@ -1,0 +1,20 @@
+# Files every markdown check leaves out, or leaves out for some checks (the house's md_scope.py,
+# read by link_guard, the render check and plain words; /git-manage tidy markdown). One entry per
+# group of files, with why and who decided. --show-suppressed checks them anyway.
+#
+# vendor/ and _site/ need no rule: git ignores them, so no check lists them.
+
+[[skip]]
+files = [
+  "_pages/**",
+  "_posts/**",
+  "_drafts/**",
+  "_portfolio/**",
+  "_publications/**",
+  "_talks/**",
+  "_teaching/**",
+]
+kinds = ["dead", "math"]
+reason = "Jekyll pages of the website: a link such as /teaching/ai4do/2025/reading-list is the site's permalink, not a file, and the page is drawn by Jekyll's kramdown on the site, not by GitHub, so GitHub's math and table rules do not hold. _pages/markdown.md and _pages/archive-layout-with-content.md are Academic Pages' sample pages. Paths written as code and numbered headings are still checked"
+date = 2026-12-12
+decided = "the session, when KD asked to finish the homepage link cleanup (2026-12-12)"

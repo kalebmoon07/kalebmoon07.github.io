@@ -5,18 +5,18 @@ Personal academic website built on Jekyll/[Academic Pages](https://github.com/ac
 ## Content Model
 
 - Static website pages:
-  - `_pages/about.md`
-  - `_pages/cv.md`
-  - `_pages/projects.md`
-  - `_pages/research.md`
-  - `_pages/talks.md`
-  - `_pages/teaching.md`
+  - [_pages/about.md](_pages/about.md)
+  - [_pages/cv.md](_pages/cv.md)
+  - [_pages/projects.md](_pages/projects.md)
+  - [_pages/research.md](_pages/research.md)
+  - [_pages/talks.md](_pages/talks.md)
+  - [_pages/teaching.md](_pages/teaching.md)
 - Generated collections:
   - `_publications/`
   - `_talks/`
   - `_teaching/`
 - Sync scripts:
-  - `scripts/sync_from_resume.py`
+  - [scripts/sync_from_resume.py](scripts/sync_from_resume.py)
   - `{resume-main}\automation\export_publications.py`
 
 ## What Syncs from `resume-main`
@@ -41,11 +41,11 @@ The following stay hand-maintained on the website and are intentionally not over
 
 The sync script does not require a hard-coded repo path in source control.
 
-It resolves the CV repo from, in order:
+It resolves the CV repo from the first of these that is set:
 
-1. `--resume-repo`
-2. `HOMEPAGE_RESUME_REPO`
-3. `.tmp/sync_from_resume.local.json`
+- the option `--resume-repo`;
+- the environment variable `HOMEPAGE_RESUME_REPO`;
+- the local file [.tmp/sync_from_resume.local.json](.tmp/sync_from_resume.local.json).
 
 Example first run:
 
@@ -53,7 +53,7 @@ Example first run:
 python .\scripts\sync_from_resume.py --resume-repo ..\resume-main
 ```
 
-That command also saves the local path into `.tmp/sync_from_resume.local.json`, so later runs can use:
+That command also saves the local path into [.tmp/sync_from_resume.local.json](.tmp/sync_from_resume.local.json), so later runs can use:
 
 ```powershell
 python .\scripts\sync_from_resume.py
@@ -61,19 +61,19 @@ python .\scripts\sync_from_resume.py
 
 ## Local Workflow
 
-### 1. Sync from the LaTeX CV
+### Sync from the LaTeX CV
 
 ```powershell
 python .\scripts\sync_from_resume.py
 ```
 
-### 2. Build the site
+### Then build the site
 
 ```powershell
 bundle exec jekyll build --config _config.yml,_config_local.yml
 ```
 
-### 3. Serve locally
+### Then serve it locally
 
 ```powershell
 scripts\serve.bat
