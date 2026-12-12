@@ -1,0 +1,7 @@
+# Every text file is LF, in the index and in the work tree, on every machine: Git for Windows sets
+# core.autocrlf, so without the eol rule a checkout writes CRLF while the editors write LF, and the
+# work tree drifts into a mix that git diff cannot show.
+* text=auto eol=lf
+# cmd.exe can lose its place in a batch file with LF endings.
+*.bat text eol=crlf
+*.cmd text eol=crlf
